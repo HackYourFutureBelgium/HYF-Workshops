@@ -23,4 +23,7 @@ b) What will `result2` evaluate to? Explain your answer
 c) Try to summarise the main difference between `logSum` and `calculateSum`
 
 
-{YOUR ANSWERS HERE}
+- b. A number (the result of the argument's addition).
+- c. Undefined.
+- - `result1` return the result of the argument's addition : result1  = 42.
+- - `result1` return nothing just execute the console.log function.
