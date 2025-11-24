@@ -9,8 +9,19 @@ What do you think the output will look like?
 If some parts of the code are unfamiliar, then look them up on MDN.
 Write your prediction below:
 
-{YOUR PREDICTION HERE}
+"
+*
+**
+***
+****
+*****
+******
+*******
+********
+*********
+**********
+"
 
 Once you've written your prediction, then commit your work. Now actually run `0.js` using node and write your answer below:
 
-{ACTUAL OBSERVED BEHAVIOUR}
+The loop will turn 10 times. The repeat function repeat n time the char.
